@@ -2,9 +2,9 @@
 
 ## 1. Project Description
 
-SmartTask is an Android mobile application designed to help small businesses organize employee responsibilities, manage daily tasks, and improve workplace communication. The application will provide employees and managers with a centralized platform for assigning tasks, tracking deadlines, sharing company documents, and monitoring productivity.
+SmartTask is an Android mobile app that has been created in order to facilitate the process of organizing staff duties, managing their tasks, and improving communication within small businesses. The app will be used as an effective platform for task assignment, setting deadlines, company documents exchange, and productivity control.
 
-The primary purpose of SmartTask is to simplify everyday business operations by providing an organized and accessible employee task management system.
+The main goal of creating SmartTask is the facilitation of the business process through task management for employees.
 
 ## 2. Problem Addressed
 
